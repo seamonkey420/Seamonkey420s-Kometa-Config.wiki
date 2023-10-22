@@ -12,7 +12,7 @@ docker run --rm -it -v "/volume1/docker/pmm:/config:rw" meisnate12/plex-meta-man
 ## ##### Synology Task Run Command (just remove -it flags! run as root) #####
 docker run --rm -v "/volume1/docker/pmm:/config:rw" meisnate12/plex-meta-manager:develop --config "/config/config-4k.yml" --run
 
-## # ##### Docker Commands in Docker Terminal/Console #####
+## ##### Docker Commands in Docker Terminal/Console #####
 --run in docker terminal/console--
 
 python plex_meta_manager.py -r
