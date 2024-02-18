@@ -3,6 +3,7 @@
 Here are some basic ssh/putty commands that are useful when dealing with pmm.
 
 _**Notes about commands: **_
+* replace config-4k.yml with your .yml filename
 * replace /volume1/docker/pmm with your pmm folder path
 * if are using develop docker image, add :develop to meisnate12/plex-meta-manager (ie meisnate12/plex-meta-manager:develop)
 
