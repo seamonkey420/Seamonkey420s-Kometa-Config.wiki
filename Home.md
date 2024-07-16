@@ -4,6 +4,8 @@ Here are some basic ssh/putty commands that are useful when dealing with pmm.
 
 _**Notes about commands: **_
 * if are using develop docker image, add :develop to kometateam/kometa (ie kometateam/kometa:develop)
+
+
 **Example command to run specific .ymls from putty / ssh (replace config-custom.yml with your yml):**
 ```
 sudo -i
