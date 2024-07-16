@@ -3,25 +3,25 @@
 Here are some basic ssh/putty commands that are useful when dealing with pmm.
 
 _**Notes about commands: **_
-* if are using develop docker image, add :develop to kometateam/kometa (ie kometateam/kometa:develop)
+* if are using develop docker image, replace :latest with :develop to kometateam/kometa:latest (ie kometateam/kometa:develop)
 
 
 **Example command to run specific .ymls from putty / ssh (replace config-custom.yml with your yml):**
 ```
 sudo -i
 
-docker run --rm -it -v "/volume1/docker/kometa:/config:rw" kometateam/kometa --config "/config/config-custom.yml" --run
+docker run --rm -it -v "/volume1/docker/kometa:/config:rw" kometateam/kometa:latest --config "/config/config-custom.yml" --run
 ```
 
 **Example command to run in Synology as scheduled task (ran as root):**
 ```
-docker run --rm -v "/volume1/docker/kometa:/config:rw" kometateam/kometa --config "/config/config.yml" --run
+docker run --rm -v "/volume1/docker/kometa:/config:rw" kometateam/kometa:latest --config "/config/config-custom.yml" --run
 ```
 **Example command to run in terminal in Docker or Container Manager within Synology's DSM7 (second line shows running specific config yml file):**
 ```
 python kometa.py -r
 
-python kometa.py --config /config/config-4k.yml
+python kometa.py --config /config/config-custom.yml
 ```
 ### OUTDATED: PMM Cleanup Commands (does require pmm-cleanup docker image/container to be setup)
 --report files:
