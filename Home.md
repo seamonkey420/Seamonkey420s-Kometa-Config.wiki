@@ -3,28 +3,23 @@
 Here are some basic ssh/putty commands that are useful when dealing with pmm.
 
 _**Notes about commands: **_
-* replace config-4k.yml with your .yml filename
-* replace /volume1/docker/pmm with your pmm folder path
-* if are using develop docker image, add :develop to meisnate12/plex-meta-manager (ie meisnate12/plex-meta-manager:develop)
+* if are using develop docker image, add :develop to kometateam/kometa (ie kometateam/kometa:develop)
+**Example command to run specific .ymls from putty / ssh (replace config-custom.yml with your yml):**
+```
+sudo -i
 
-### Custom Running of Configs from Putty
-```
-docker run --rm -it -v "/volume1/docker/pmm:/config:rw" meisnate12/plex-meta-manager --config "/config/config-4k.yml" --run
-```
-
-### Synology Task Run Command (just remove -it flags! run as root)
-```
-docker run --rm -v "/volume1/docker/pmm:/config:rw" meisnate12/plex-meta-manager --config "/config/config-4k.yml" --run
+docker run --rm -it -v "/volume1/docker/kometa:/config:rw" kometateam/kometa --config "/config/config-custom.yml" --run
 ```
 
-### Command to run in Docker Terminal/Console
---call default config.yml
+**Example command to run in Synology as scheduled task (ran as root):**
 ```
-python plex_meta_manager.py -r
+docker run --rm -v "/volume1/docker/kometa:/config:rw" kometateam/kometa --config "/config/config.yml" --run
 ```
---custom yml
+**Example command to run in terminal in Docker or Container Manager within Synology's DSM7 (second line shows running specific config yml file):**
 ```
-python plex_meta_manager.py --config /config/config-4k.yml
+python kometa.py -r
+
+python kometa.py --config /config/config-4k.yml
 ```
 ### OUTDATED: PMM Cleanup Commands (does require pmm-cleanup docker image/container to be setup)
 --report files:
